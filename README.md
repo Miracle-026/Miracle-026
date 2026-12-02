@@ -21,6 +21,8 @@ Gmail: chukwuanugo.onuchukwu@gmail.com.
 **Languages & Querying**  
 Python
 SQL
+<img src="https://jsdelivr.net" alt="python" width="45" height="45" style="margin-right: 10px;"/>
+<img src="https://jsdelivr.net" alt="sql" width="45" height="45" style="margin-right: 10px;"/>
 
 **Machine Learning & Data Science**  
 Scikit Learn
