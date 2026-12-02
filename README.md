@@ -29,10 +29,14 @@ Gmail: chukwuanugo.onuchukwu@gmail.com.
 <img src="./xgboost.png" alt="XGBoost" width="45" height="45" style="margin-right: 10px;"/>
 
 **NLP & AI Engineering**  
-<img src="./huggingface.png" alt="Hugging Face" width="45" height="45" style="margin-right: 10px;"/> Hugging Face     <img src="./pytorch.png" alt="PyTorch" width="45" height="45" style="margin-right: 10px;"/> PyTorch     <img src="./langchain.png" alt="LangChain" width="45" height="45" style="margin-right: 10px;"/> Langchain
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/huggingface/huggingface-original.svg" alt="Python" width="45" height="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="Python" width="45" height="45"/>
+<img src="./langchain.png" alt="LangChain" width="45" height="45" style="margin-right: 10px;"/>
 
 **Data Pipelines & Tools**  
-<img src="./git.png" alt="Git" width="45" height="45" style="margin-right: 10px;"/> Git     <img src="./docker.png" alt="Docker" width="45" height="45"/> Docker     <img src="./jupyter.png" alt="Jupyter" width="45" height="45" style="margin-right: 10px;"/> Jupyter
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Python" width="45" height="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Python" width="45" height="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" alt="Python" width="45" height="45"/>
 
 ---
 
