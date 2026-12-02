@@ -19,7 +19,7 @@ Gmail: chukwuanugo.onuchukwu@gmail.com.
 ### Tech Stack
 
 **Languages & Querying**  
-<img src="./python.png" alt="Python" width="45" height="45" style="margin-right: 10px;"/>Python | <img src="./sql.png" alt="SQL" width="45" height="45" style="margin-right: 10px;"/>SQL
+<img src="./python.png" alt="Python" width="45" height="45" style="margin-right: 10px;"/>Python   <img src="./sql.png" alt="SQL" width="45" height="45" style="margin-right: 10px;"/>SQL
 
 
 **Machine Learning & Data Science**  
