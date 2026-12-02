@@ -66,8 +66,7 @@ Gmail: chukwuanugo.onuchukwu@gmail.com.
 ---
 
 ### Education & Ecosystem
-* **University of Nigeria, Nsukka (UNN)** — B.Sc. / Engineering *(2021 – 2026)*
-* Active participant in the **Solution Innovation District (SID)** startup and tech ecosystem.
+* **University of Nigeria, Nsukka (UNN)** — B.Eng in Electronics & Computer Engineering *(2021 – 2026)*
 
 ---
 
