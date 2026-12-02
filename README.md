@@ -19,11 +19,11 @@ Gmail: chukwuanugo.onuchukwu@gmail.com.
 ### Tech Stack
 
 **Languages & Querying**  
-<img src="./python.png" alt="Python" width="45" height="45" style="margin-right: 10px;"/> Python   <img src="./sql.png" alt="SQL" width="45" height="45" style="margin-right: 10px;"/> SQL
+Python <img src="./python.png" alt="Python" width="45" height="45" style="margin-right: 10px;"/>   SQL <img src="./sql.png" alt="SQL" width="45" height="45" style="margin-right: 10px;"/>
 
 
 **Machine Learning & Data Science**  
-<img src="./pandas.png" alt="Pandas" width="45" height="45" style="margin-right: 10px;"/> Pandas     <img src="./numpy.png" alt="NumPy" width="45" height="45" style="margin-right: 10px;"/>  NumPy    <img src="./scikitlearn.png" alt="Scikit-Learn" width="45" height="45" style="margin-right: 10px;"/> Scikit-Learn     <img src="./xgboost.png" alt="XGBoost" width="45" height="45" style="margin-right: 10px;"/> XGBoost
+Pandas <img src="./pandas.png" alt="Pandas" width="45" height="45" style="margin-right: 10px;"/>     NumPy <img src="./numpy.png" alt="NumPy" width="45" height="45" style="margin-right: 10px;"/>    Scikit-Learn <img src="./scikitlearn.png" alt="Scikit-Learn" width="45" height="45" style="margin-right: 10px;"/>     XGBoost <img src="./xgboost.png" alt="XGBoost" width="45" height="45" style="margin-right: 10px;"/>
 
 **NLP & AI Engineering**  
 <img src="./huggingface.png" alt="Hugging Face" width="45" height="45" style="margin-right: 10px;"/> Hugging Face     <img src="./pytorch.png" alt="PyTorch" width="45" height="45" style="margin-right: 10px;"/> PyTorch     <img src="./langchain.png" alt="LangChain" width="45" height="45" style="margin-right: 10px;"/> Langchain
