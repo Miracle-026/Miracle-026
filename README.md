@@ -6,9 +6,13 @@ Building end-to-end data pipelines, predictive machine learning models, and NLP 
 [![LinkedIn](https://shields.io)](https://linkedin.com/in/chukwuanugo-onuchukwu-388342348/)
 [![Gmail](https://shields.io)](mailto:chukwuanugo.onuchukwu@gmail.com)
 
-<a href="https://linkedin.com/in/chukwuanugo-onuchukwu-388342348" target="_blank">
-  <img src="https://jsdelivr.net" alt="LinkedIn" width="40" height="40" style="vertical-align:middle; margin-right: 15px;"/>
+<a href="https://linkedin.com" target="_blank">
+  <img src="https://shields.io" alt="LinkedIn"/>
 </a>
+<a href="mailto:YOUR_EMAIL@gmail.com">
+  <img src="https://shields.io" alt="Gmail"/>
+</a>
+
 ---
 
 ### Core Focus
