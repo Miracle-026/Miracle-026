@@ -3,8 +3,9 @@
 
 Building end-to-end data pipelines, predictive machine learning models, and NLP systems. Focused on turning raw, messy datasets into reliable production insights.
 
-LinkedIn: https://www.linkedin.com/in/chukwuanugo-onuchukwu-388342348
-Gmail: chukwuanugo.onuchukwu@gmail.com
+LinkedIn: https://www.linkedin.com/in/chukwuanugo-onuchukwu-388342348.
+
+Gmail: chukwuanugo.onuchukwu@gmail.com.
 
 ---
 
