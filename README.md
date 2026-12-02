@@ -20,7 +20,14 @@ Gmail: chukwuanugo.onuchukwu@gmail.com.
 
 **Languages & Querying**  
 Python <img src="./python.png" alt="Python" width="45" height="45" style="margin-right: 10px;"/>   SQL <img src="./sql.png" alt="SQL" width="45" height="45" style="margin-right: 10px;"/>
-<img src="https://jsdelivr.net" alt="docker" width="45" height="45"/>
+<svg xmlns="http://w3.org" width="45" height="45" viewBox="0 0 600 600" style="margin-right: 10px; vertical-align: middle;">
+    <path fill="url(#py-grad-1)" d="M297.8 1.6c-152.3 0-142.8 66-142.8 66l.2 68.4h145.4v20.6H97.5S0 145.6 0 299.2s85 148.3 85 148.3h50.8v-71.3s-2.7-85.1 83.8-85.1h144.1s81 1.3 81-78.3V81.2S457 1.6 297.8 1.6m-80.1 46a26.1 26.1 0 1 1 0 52.2 26.1 26.1 0 0 1 0-52.2"/>
+    <path fill="url(#py-grad-2)" d="M302.2 598.4c152.3 0 142.8-66 142.8-66l-.2-68.4H299.4v-20.6h203.1s97.5 11 97.5-142.6-85-148.3-85-148.3h-50.8V224s2.7 85-83.8 85H236.3s-81-1.3-81 78.3v131.6s-12.3 79.6 146.9 79.6m80.1-46a26.1 26.1 0 1 1 0-52.2 26.1 26.1 0 0 1 0 52.2"/>
+    <defs>
+      <linearGradient id="py-grad-1" x1="5766.1" x2="35500.2" y1="5370.3" y2="34807.5" gradientUnits="userSpaceOnUse"><stop stop-color="#387EB8"/><stop offset="1" stop-color="#366994"/></linearGradient>
+      <linearGradient id="py-grad-2" x1="8665.6" x2="40596.9" y1="9329.5" y2="39514.8" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE052"/><stop offset="1" stop-color="#FFC331"/></linearGradient>
+    </defs>
+</svg>
 
 **Machine Learning & Data Science**  
 Pandas <img src="./pandas.png" alt="Pandas" width="45" height="45" style="margin-right: 10px;"/>     NumPy <img src="./numpy.png" alt="NumPy" width="45" height="45" style="margin-right: 10px;"/>    Scikit-Learn <img src="./scikitlearn.png" alt="Scikit-Learn" width="45" height="45" style="margin-right: 10px;"/>     XGBoost <img src="./xgboost.png" alt="XGBoost" width="45" height="45" style="margin-right: 10px;"/>
