@@ -19,8 +19,8 @@ Gmail: chukwuanugo.onuchukwu@gmail.com.
 ### Tech Stack
 
 **Languages & Querying**  
-Python <img src="./python.png" alt="Python" width="45" height="45" style="margin-right: 10px;"/>   SQL <img src="./sql.png" alt="SQL" width="45" height="45" style="margin-right: 10px;"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="45" height="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sql/sql-original.svg" alt="SQL" width="45" height="45"/>
 
 **Machine Learning & Data Science**  
 Pandas <img src="./pandas.png" alt="Pandas" width="45" height="45" style="margin-right: 10px;"/>     NumPy <img src="./numpy.png" alt="NumPy" width="45" height="45" style="margin-right: 10px;"/>    Scikit-Learn <img src="./scikitlearn.png" alt="Scikit-Learn" width="45" height="45" style="margin-right: 10px;"/>     XGBoost <img src="./xgboost.png" alt="XGBoost" width="45" height="45" style="margin-right: 10px;"/>
