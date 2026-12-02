@@ -19,26 +19,33 @@ Gmail: chukwuanugo.onuchukwu@gmail.com.
 ### Tech Stack
 
 **Languages & Querying**  
-Python
-SQL
-<img src="https://jsdelivr.net" alt="python" width="45" height="45" style="margin-right: 10px;"/>
-<img src="https://jsdelivr.net" alt="sql" width="45" height="45" style="margin-right: 10px;"/>
+<img src="./python.png" alt="Python" width="45" height="45" style="margin-right: 10px;"/>
+
+<img src="./sql.png" alt="SQL" width="45" height="45" style="margin-right: 10px;"/>
+
 
 **Machine Learning & Data Science**  
-Scikit Learn
-XGBoost
-Pandas
-NumPy
+<img src="./pandas.png" alt="Pandas" width="45" height="45" style="margin-right: 10px;"/>
+
+<img src="./numpy.png" alt="NumPy" width="45" height="45" style="margin-right: 10px;"/>
+
+<img src="./scikitlearn.png" alt="Scikit-Learn" width="45" height="45" style="margin-right: 10px;"/>
+
+<img src="./xgboost.png" alt="XGBoost" width="45" height="45" style="margin-right: 10px;"/>
 
 **NLP & AI Engineering**  
-HuggingFace
-PyTorch
-LangChain
+<img src="./huggingface.png" alt="Hugging Face" width="45" height="45" style="margin-right: 10px;"/>
+
+<img src="./pytorch.png" alt="PyTorch" width="45" height="45" style="margin-right: 10px;"/>
+
+  <img src="./langchain.png" alt="LangChain" width="45" height="45" style="margin-right: 10px;"/>
 
 **Data Pipelines & Tools**  
-Git
-Docker
-Jupyter
+<img src="./git.png" alt="Git" width="45" height="45" style="margin-right: 10px;"/>
+
+<img src="./docker.png" alt="Docker" width="45" height="45"/>
+
+<img src="./jupyter.png" alt="Jupyter" width="45" height="45" style="margin-right: 10px;"/>
 
 ---
 
