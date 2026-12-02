@@ -19,24 +19,24 @@ Gmail: chukwuanugo.onuchukwu@gmail.com.
 ### Tech Stack
 
 **Languages & Querying**  
-![Python](https://shields.io)
-![SQL](https://shields.io)
+Python
+SQL
 
 **Machine Learning & Data Science**  
-![Scikit-Learn](https://shields.io)
-![XGBoost](https://shields.io)
-![Pandas](https://shields.io)
-![NumPy](https://shields.io)
+Scikit Learn
+XGBoost
+Pandas
+NumPy
 
 **NLP & AI Engineering**  
-![Hugging Face](https://shields.io)
-![PyTorch](https://shields.io)
-![LangChain](https://shields.io)
+HuggingFace
+PyTorch
+LangChain
 
 **Data Pipelines & Tools**  
-![Git](https://shields.io)
-![Docker](https://shields.io)
-![Jupyter](https://shields.io)
+Git
+Docker
+Jupyter
 
 ---
 
