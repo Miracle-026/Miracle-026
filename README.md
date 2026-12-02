@@ -3,12 +3,10 @@
 
 Building end-to-end data pipelines, predictive machine learning models, and NLP systems. Focused on turning raw, messy datasets into reliable production insights.
 
-[![LinkedIn](https://shields.io)](https://linkedin.com/in/chukwuanugo-onuchukwu-388342348/)
-[![Gmail](https://shields.io)](mailto:chukwuanugo.onuchukwu@gmail.com)
-
 <a href="https://linkedin.com/in/chukwuanugo-onuchukwu-388342348" target="_blank">
   <img src="./linkedin.png" alt="LinkedIn" width="35" height="35" style="vertical-align:middle; margin-right: 10px;"/>
 </a>
+
 <a href="mailto:chukwuanugo.onuchukwu@gmail.com">
   <img src="./gmail.png" alt="Gmail" width="35" height="35" style="vertical-align:middle;"/>
 </a>
