@@ -23,7 +23,10 @@ Gmail: chukwuanugo.onuchukwu@gmail.com.
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="SQL" width="45" height="45"/>
 
 **Machine Learning & Data Science**  
-Pandas <img src="./pandas.png" alt="Pandas" width="45" height="45" style="margin-right: 10px;"/>     NumPy <img src="./numpy.png" alt="NumPy" width="45" height="45" style="margin-right: 10px;"/>    Scikit-Learn <img src="./scikitlearn.png" alt="Scikit-Learn" width="45" height="45" style="margin-right: 10px;"/>     XGBoost <img src="./xgboost.png" alt="XGBoost" width="45" height="45" style="margin-right: 10px;"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="Pandas" width="45" height="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy" width="45" height="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" alt="Python" width="45" height="45"/>
+<img src="./xgboost.png" alt="XGBoost" width="45" height="45" style="margin-right: 10px;"/>
 
 **NLP & AI Engineering**  
 <img src="./huggingface.png" alt="Hugging Face" width="45" height="45" style="margin-right: 10px;"/> Hugging Face     <img src="./pytorch.png" alt="PyTorch" width="45" height="45" style="margin-right: 10px;"/> PyTorch     <img src="./langchain.png" alt="LangChain" width="45" height="45" style="margin-right: 10px;"/> Langchain
