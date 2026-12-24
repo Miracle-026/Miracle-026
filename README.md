@@ -3,9 +3,7 @@
 
 Building end-to-end data pipelines, predictive machine learning models, and NLP systems. Focused on turning raw, messy datasets into reliable production insights.
 
-LinkedIn: https://www.linkedin.com/in/chukwuanugo-onuchukwu-388342348.
-
-Gmail: chukwuanugo.onuchukwu@gmail.com.
+[LinkedIn](https://www.linkedin.com/in/chukwuanugo-onuchukwu-388342348/) | [Email](mailto:chukwuanugo.onuchukwu@gmail.com)
 
 ---
 
@@ -42,47 +40,30 @@ Gmail: chukwuanugo.onuchukwu@gmail.com.
 
 ### Featured Projects
 
-#### 1. [Red Wine Quality Prediction — Regressor Benchmarking](#) *(Add GitHub Repo Link)*
-* **Problem:** Predicting continuous wine quality scores from physicochemical test data while minimizing overfitting.
-* **Approach:** Evaluated Decision Tree, Random Forest, and XGBoost regressors using 5-Fold Cross-Validation, Mean Absolute Error (MAE), and $R^2$.
-* **Outcome:** XGBoost outperformed baseline tree models, achieving the lowest error rate (**MAE: 0.4071**).
-* **Stack:** `Python` `XGBoost` `Scikit-Learn` `Pandas`
+#### 1. [Delivery Delay Early-Warning System](https://github.com/Miracle-026/ecommerce-delivery-pipeline) *(in progress)*
+* **Problem:** Online stores often find out that an order is late only after the customer does.
+* **Goal:** Score each new order for late-delivery risk at the moment of purchase, using real Brazilian e-commerce data (Olist).
+* **So far:** Automated dataset download, PostgreSQL schemas with separate pipeline and read-only app roles, and tests that run on every pull request.
+* **Stack:** `Python` `SQL` `PostgreSQL` `Docker` `GitHub Actions`
 
-#### 2. [Ames Housing Price Prediction (Kaggle)](#) *(Add GitHub Repo Link)*
-* **Problem:** Modeling residential sale prices across 79 explanatory variables with heavy missingness and skewed distributions.
-* **Approach:** Built an end-to-end preprocessing pipeline featuring custom imputation, outlier handling, feature engineering, and regularized regression models.
-* **Stack:** `Python` `NumPy` `Pandas` `Scikit-Learn`
+#### 2. [Red Wine Quality Prediction](https://github.com/Miracle-026/Tech-Projects/tree/main/Wine%20Quality)
+* **Problem:** Predicting a wine's quality score from its lab measurements.
+* **Approach:** Compared Decision Tree, Random Forest and XGBoost models with repeated 5-fold cross-validation.
+* **Outcome:** Found that 240 duplicate rows were leaking into validation and making the results look better than they were. After the fix, the average error is **0.50 points**, compared with 0.67 for a simple baseline.
+* **Stack:** `Python` `Scikit-Learn` `XGBoost` `Pandas`
 
-#### 3. [Binary Classification & Interpretability Pipeline — Titanic Dataset](#) *(Add GitHub Repo Link)*
-* **Problem:** Predicting passenger survival probabilities while maintaining transparent model decision-making.
-* **Approach:** Conducted EDA, engineered domain-specific features, tuned hyperparameters, and applied model interpretability techniques to explain feature importance.
+#### 3. [Titanic Survival Prediction (Kaggle)](https://github.com/Miracle-026/Tech-Projects/tree/main/Titanic)
+* **Problem:** Predicting which passengers survived, and understanding why.
+* **Approach:** Built a leak-free preprocessing pipeline and measured which features matter most on unseen passengers.
+* **Outcome:** **83.4%** cross-validated accuracy, compared with 78.7% for a simple rule based on sex.
 * **Stack:** `Python` `Scikit-Learn` `Pandas`
-
-#### 4. [Upcoming: End-to-End NLP / Data Pipeline Project](#) *(Placeholder)*
-* **Problem:** *Describe the raw data source or business bottleneck you are solving.*
-* **Approach:** *Outline your ingestion, transformation, modeling, or deployment architecture.*
-* **Stack:** `SQL` `Python` `NLP`
 
 ---
 
-### Education & Ecosystem
+### Education
 * **University of Nigeria, Nsukka (UNN)** — B.Eng in Electronics & Computer Engineering *(2021 – 2026)*
 
 ---
 
 ### Open To
 Data Engineering, Machine Learning Engineering, AI Engineering, and Data Analyst roles—remote or hybrid. Reach out via [LinkedIn](https://www.linkedin.com/in/chukwuanugo-onuchukwu-388342348/) or [email](mailto:chukwuanugo.onuchukwu@gmail.com).
-<!--
-**Miracle-026/Miracle-026** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
